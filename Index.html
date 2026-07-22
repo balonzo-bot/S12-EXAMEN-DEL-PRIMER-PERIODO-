@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechPulse - El Futuro de la Tecnología</title>
+  <style>
+    /* --- RESETS Y ESTILOS GENERALES --- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      background-color: #0f172a;
+      color: #f8fafc;
+      line-height: 1.6;
+    }
+
+    /* --- NAVEGACIÓN --- */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 8%;
+      background: rgba(15, 23, 42, 0.95);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 1px solid #1e293b;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #38bdf8;
+      letter-spacing: 1px;
+    }
+
+    /* --- SECCIÓN 1: HERO / PRESENTACIÓN --- */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      padding: 4rem 8%;
+      min-height: 80vh;
+      gap: 2rem;
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .hero-text h1 {
+      font-size: 3rem;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+      color: #ffffff;
+    }
+
+    .hero-text p {
+      font-size: 1.2rem;
+      color: #94a3b8;
+      margin-bottom: 2rem;
+    }
+
+    /* Botón / Llamada a la acción (CTA) */
+    .btn-cta {
+      display: inline-block;
+      background: linear-gradient(135deg, #0284c7, #38bdf8);
+      color: #ffffff;
+      padding: 0.9rem 2.2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 4px 14px rgba(56, 189, 248, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    .btn-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(56, 189, 248, 0.5);
+    }
+
+    /* Recurso Visual */
+    .hero-image {
+      flex: 1;
+      min-width: 300px;
+      text-align: center;
+    }
+
+    .hero-image img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 16px;
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+      border: 1px solid #334155;
+    }
+
+    /* --- SECCIÓN 2: INNOVACIONES (TARJETAS) --- */
+    .features {
+      padding: 5rem 8%;
+      background-color: #1e293b;
+      text-align: center;
+    }
+
+    .features h2 {
+      font-size: 2.2rem;
+      margin-bottom: 3rem;
+      color: #38bdf8;
+    }
+
+    .cards-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+    }
+
+    .card {
+      background-color: #0f172a;
+      padding: 2.5rem 1.5rem;
+      border-radius: 12px;
+      flex: 1;
+      min-width: 260px;
+      max-width: 350px;
+      border: 1px solid #334155;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 1rem;
+      color: #f1f5f9;
+    }
+
+    .card p {
+      color: #94a3b8;
+      font-size: 0.95rem;
+    }
+
+    /* --- SECCIÓN 3: RECURSOS Y ENLACE EXTERNO --- */
+    .resources {
+      padding: 5rem 8%;
+      text-align: center;
+    }
+
+    .resources h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .resources p {
+      max-width: 600px;
+      margin: 0 auto 1.5rem auto;
+      color: #94a3b8;
+    }
+
+    /* Enlace externo */
+    .external-link {
+      color: #38bdf8;
+      text-decoration: underline;
+      font-weight: 600;
+      transition: color 0.2s ease;
+    }
+
+    .external-link:hover {
+      color: #7dd3fc;
+    }
+
+    /* --- FOOTER --- */
+    footer {
+      text-align: center;
+      padding: 2rem;
+      border-top: 1px solid #1e293b;
+      color: #64748b;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navegación Superior -->
+  <header>
+    <div class="logo">TechPulse</div>
+  </header>
+
+  <!-- SECCIÓN 1: Hero / Presentación Principal -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Explora la Nueva Era Tecnológica</h1>
+      <p>Descubre cómo la inteligencia artificial, la computación en la nube y la automatización están rediseñando el futuro digital hoy mismo.</p>
+      
+      <!-- Llamada a la Acción (CTA) -->
+      <a href="#pilares" class="btn-cta">Descubrir Pilares</a>
+    </div>
+    
+    <!-- Recurso Visual (Imagen) -->
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="Microchip e innovación tecnológica">
+    </div>
+  </section>
+
+  <!-- SECCIÓN 2: Pilares / Características -->
+  <section class="features" id="pilares">
+    <h2>Pilares Tecnológicos</h2>
+    <div class="cards-container">
+      <div class="card">
+        <h3>🤖 Inteligencia Artificial</h3>
+        <p>Modelos de aprendizaje profundo diseñados para optimizar tareas complejas en tiempo récord.</p>
+      </div>
+      <div class="card">
+        <h3>🌐 Internet de las Cosas</h3>
+        <p>Interconexión digital entre dispositivos cotidianos e infraestructura industrial avanzada.</p>
+      </div>
+      <div class="card">
+        <h3>🛡️ Ciberseguridad</h3>
+        <p>Sistemas defensivos impulsados por algoritmos proactivos para proteger la información vital.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 3: Recursos Externos -->
+  <section class="resources">
+    <h2>Mantente Informado</h2>
+    <p>Para profundizar en los avances más recientes e investigaciones del sector científico y tecnológico global, te recomendamos consultar medios especializados.</p>
+    
+    <!-- Enlace Externo -->
+    <p>
+      Visita la publicación oficial de <a href="https://www.technologyreview.es/" target="_blank" rel="noopener noreferrer" class="external-link">MIT Technology Review en Español</a>.
+    </p>
+  </section>
+
+  <!-- Pie de página -->
+  <footer>
+    <p>&copy; TechPulse. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
